@@ -12,6 +12,7 @@ I build small, sharp CLI/TUI tools and MCP servers that AI clients can actually 
 
 | Project · 项目 | English | 中文 |
 | --- | --- | --- |
+| [**markdown-preview**](https://github.com/zouxiaoliang/markdown-preview) | Terminal Markdown previewer (`mdpeek`) — read agent-written docs on a remote Linux host over SSH without downloading them or opening a browser; outline jump, reload, light/dark themes | 终端 Markdown 预览（`mdpeek`）：SSH 登录远程 Linux 后直接阅读 agent 生成的文档，不必下载到本地或打开浏览器；支持大纲跳转、重新读取与明暗主题 |
 | [**zloom**](https://github.com/zouxiaoliang/zloom) | Manifest-driven Zsh plugin manager descended from zgen — static, byte-compiled init.zsh, fisher-style manifest, deferred loading, oh-my-zsh / Prezto | 由 zgen 演进而来的清单驱动 Zsh 插件管理器：静态、经字节码编译的 init.zsh，支持 fisher 风格清单、延迟加载、oh-my-zsh 与 Prezto |
 | [**jenkins-mcp-go**](https://github.com/zouxiaoliang/jenkins-mcp-go) | Jenkins MCP server — expose a Jenkins controller to AI clients over stdio or Streamable HTTP | Jenkins MCP 服务：把 Jenkins 控制器暴露给 AI 客户端，stdio / Streamable HTTP |
 | [**mihomoctl**](https://github.com/zouxiaoliang/mihomoctl) | TUI/CLI for Mihomo (Clash Meta) — manage proxies, rules, and connections from the terminal | Mihomo（Clash Meta）终端 TUI/CLI，管理代理、规则与连接 |
